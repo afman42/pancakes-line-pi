@@ -1,9 +1,9 @@
 from pathlib import Path
 
 LINE = (
-    "Mix 1 cup flour, ½ tsp baking soda, 1 cup buttermilk, 1 egg and 1 tbsp "
-    "browned butter, leaving lumps; rest 10 min; cook ¼-cup rounds in a 350°F "
-    "pan; flip when bubbles stay open and cook 1 min more."
+    "Mix 1c flour, 1c buttermilk, ½ tsp baking soda, 1 egg, 1 tbsp sugar, "
+    "¼ tsp salt & 1 tbsp browned butter; keep lumpy; rest 10 min; 350°F pan: "
+    "¼-cup rounds; flip when bubbles stay open; cook 1 min more."
 )
 
 

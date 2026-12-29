@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/afman42/pancakes-line-pi/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/afman42/pancakes-line-pi/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 
-A one-sentence recipe for fluffy buttermilk pancakes. Browning the butter gives the batter a toasted, nutty flavor.
+These fluffy pancakes use one cup each of flour and buttermilk. A tablespoon of sugar and ¼ teaspoon of salt bring out the nutty flavor of browned butter.
 
-> Mix 1 cup flour, ½ tsp baking soda, 1 cup buttermilk, 1 egg and 1 tbsp browned butter, leaving lumps; rest 10 min; cook ¼-cup rounds in a 350°F pan; flip when bubbles stay open and cook 1 min more.
+> Mix 1c flour, 1c buttermilk, ½ tsp baking soda, 1 egg, 1 tbsp sugar, ¼ tsp salt & 1 tbsp browned butter; keep lumpy; rest 10 min; 350°F pan: ¼-cup rounds; flip when bubbles stay open; cook 1 min more.
 
 ## Run it
 
